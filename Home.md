@@ -1,9 +1,10 @@
 ## Språk
-Html
-Css
-PHP
+* Html
+* Css
+* PHP
 
 ## Ramverk
 Wordpress
 
-## En Hemsida
+## Projekt
+En Hemsida
